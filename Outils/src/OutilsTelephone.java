@@ -10,7 +10,6 @@ public class OutilsTelephone {
         numero = numero.replaceAll(p2,"");
         StringBuilder sb = new StringBuilder(numero);
         if (!numero.matches("\\d{10}")){
-            System.err.print("Le numero de téléphone "+ numero +" n'est pas conforme !\n");
             numero = "<< numero incorrect >>";
             return numero;
         }else {
